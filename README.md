@@ -1,3 +1,18 @@
+<table>
+  <tr>
+    <td width="68%" valign="middle">
+      <h3>Olá, eu sou o Felipe Teles 👋</h3>
+      <p>Estudante de <strong>Análise e Desenvolvimento de Sistemas</strong> com experiência prática em operações digitais, automação de processos e infraestrutura Windows.</p>
+      <p>Atualmente focado em <strong>Segurança da Informação (SOC / Blue Team)</strong>, <strong>Python</strong> e <strong>Análise de Dados</strong>.</p>
+    </td>
+    <td width="32%" align="center" valign="middle">
+      <img src="./tecnologia.jpg" width="185" style="border-radius: 12px;" alt="Technologia" />
+    </td>
+  </tr>
+</table>
+
+---
+
 ### Ferramentas e tecnologias
 
 ![Python](https://img.shields.io/badge/Python-3b2338?style=for-the-badge&logo=python&logoColor=white)

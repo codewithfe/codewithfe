@@ -1,4 +1,3 @@
-
 <table>
   <tr>
     <td width="68%" valign="middle">
@@ -7,7 +6,7 @@
       <p>Atualmente focado em <strong>Segurança da Informação (SOC / Blue Team)</strong>, <strong>Python</strong> e <strong>Análise de Dados</strong>.</p>
     </td>
     <td width="32%" align="center" valign="middle">
-      <img src="./<img width="540" height="540" alt="tecnologia jpg" src="https://github.com/user-attachments/assets/9af446e3-788f-4a84-96ad-2ea9cd00ffa1" />" width="185" style="border-radius: 12px;" alt="Technologia" />
+      <img src="https://github.com/user-attachments/assets/9af446e3-788f-4a84-96ad-2ea9cd00ffa1" width="185" alt="Technologia" />
     </td>
   </tr>
 </table>
@@ -55,12 +54,13 @@
 
 ---
 
-### Cibersegurança (TryHackMe)
+### Cibersegurança & Plataformas
 
-[![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/felipeteles.oficial02.png)](https://tryhackme.com/p/felipeteles.oficial02)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-felipeteles.oficial02-3b2338?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/felipeteles.oficial02)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Felipe_Teles-3b2338?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com)
 
 ---
 
 ### Atividade no GitHub
 
-![Estatísticas GitHub](https://github-readme-stats.vercel.app/api?username=codewithfe&show_icons=true&hide_border=true&title_color=3b2338&icon_color=3b2338&text_color=333333&bg_color=ffffff)
+![Gráfico de Contribuições](https://ghchart.rshah.org/3b2338/codewithfe)

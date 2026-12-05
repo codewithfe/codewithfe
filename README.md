@@ -1,3 +1,4 @@
+
 <table>
   <tr>
     <td width="68%" valign="middle">
@@ -6,7 +7,7 @@
       <p>Atualmente focado em <strong>Segurança da Informação (SOC / Blue Team)</strong>, <strong>Python</strong> e <strong>Análise de Dados</strong>.</p>
     </td>
     <td width="32%" align="center" valign="middle">
-      <img src="./tecnologia.jpg" width="185" style="border-radius: 12px;" alt="Technologia" />
+      <img src="./<img width="540" height="540" alt="tecnologia jpg" src="https://github.com/user-attachments/assets/9af446e3-788f-4a84-96ad-2ea9cd00ffa1" />" width="185" style="border-radius: 12px;" alt="Technologia" />
     </td>
   </tr>
 </table>
